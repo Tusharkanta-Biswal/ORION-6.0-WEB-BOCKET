@@ -1,0 +1,23 @@
+div img{
+               width: 300px;
+               height: 200px;
+               border-radius: 10px;
+}
+#box1 {
+      display: block;
+      height: 250px;
+      width: 300px;
+}
+#box2 {
+               display: inline;
+               height: 400px;
+               width: 500px;
+}
+#box3 {
+               display: none;         
+}
+#box4 {
+               display: inline-block;
+               height: 350px;
+               width: 450px;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+               <meta charset="UTF-8">
+               <meta name="viewport" content="width=device-width, initial-scale=1.0">
+               <title>CSS class 2</title>
+               <style>
+                              /* Universal selector */
+                              *{
+                                             color: red;
+                                             text-align: center;
+                                             background-color: aqua;
+                                             font-size: 30px;
+                              }
+                              /* id selector */
+                              #main{
+                                             color: blue;
+                                             text-align: left;
+                              }
+                              /* class selector */
+                              .sub{
+                                             color: blue;
+                                             text-align: right;         
+                              }
+                              /*  */
+                              p{
+                                             color: black;
+                              }
+                              .box p{
+                                             color: red;
+                              }
+                              h3,.container,#text{
+                                             color: black;
+                                             font-size: 25px;
+                              }
+               </style>
+</head>
+<body>
+               <h1 id="main">CSS Class 2</h1>
+               <h2 class="sub">this is a heading</h2>
+               <h3>This is a sub-heading</h3>
+               <p>This is a paragraph</p>
+               <p>This is a another paragraph</p>
+               <p>This is a another paragraph</p>
+
+               <div class="box">
+                  <p>This is a paragraph</p>
+                  <p>This is a another paragraph</p>
+                  <p>This is a another paragraph</p>
+               </div>
+
+               <h3>This is a heading</h3>
+                <div class="container">
+                  <p>This is a paragraph</p>
+                  <p>This is a another paragraph</p>
+                  <p>This is a another paragraph</p>
+               </div>
+               <span id="text">This is span</span>
+</body>
+</html>
